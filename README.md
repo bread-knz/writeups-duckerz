@@ -1,7 +1,7 @@
 # writeups-duckerz
 
 <p align="center">
-  <img src="duck-title.svg" width="340" alt="DUCKERZ">
+  <img src="image-Photoroom.png" width="340" alt="DUCKERZ">
 </p>
 
 <p align="center">
