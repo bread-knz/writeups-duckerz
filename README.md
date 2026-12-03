@@ -1,8 +1,10 @@
 # writeups-duckerz
 
-<p align="center">
-  <img src="assets/duck-title.svg" width="340" alt="DUCKERZ">
-</p>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="80" viewBox="0 0 340 80">
+  <text x="170" y="44" text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial Black, Arial, sans-serif" font-size="52"
+        font-weight="900" fill="#FFD700" letter-spacing="2">DUCKERZ</text>
+</svg>
 
 <p align="center">
   <img src="https://img.shields.io/badge/SOLVED-30-FFD700?style=for-the-badge&labelColor=0d1117" alt="solved">
