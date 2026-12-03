@@ -10,79 +10,62 @@
 <br>
 
 <div align="center">
+
 <table>
-<thead>
-<tr>
-<th align="left" width="200">Категория</th>
-<th align="left" width="300">Прогресс</th>
-<th align="right" width="80">Решено</th>
-<th align="center" width="60">Открыть</th>
-</tr>
-</thead>
-<tbody>
-<!-- Steganography: 3/10 = 30% -->
-<tr>
-<td align="left">Steganography</td>
-<td align="left"><img src="assets/bars/full.svg" width="90" height="14"><img src="assets/spacer.png" width="300" height="1" style="visibility:hidden;"></td>
-<td align="right">3/10</td>
-<td align="center"><a href="./stego/">→</a></td>
-</tr>
-<!-- Web: 15/20 = 75% -->
-<tr>
-<td align="left">Web</td>
-<td align="left"><img src="assets/bars/full.svg" width="225" height="14"><img src="assets/spacer.png" width="300" height="1" style="visibility:hidden;"></td>
-<td align="right">15/20</td>
-<td align="center"><a href="./web/">→</a></td>
-</tr>
-<!-- Reverse: 0/10 = 0% -->
-<tr>
-<td align="left">Reverse</td>
-<td align="left"><img src="assets/spacer.png" width="300" height="1" style="visibility:hidden;"></td>
-<td align="right">0/10</td>
-<td align="center"><a href="./reverse/">→</a></td>
-</tr>
-<!-- Misc: 6/10 = 60% -->
-<tr>
-<td align="left">Misc</td>
-<td align="left"><img src="assets/bars/full.svg" width="180" height="14"><img src="assets/spacer.png" width="300" height="1" style="visibility:hidden;"></td>
-<td align="right">6/10</td>
-<td align="center"><a href="./misc/">→</a></td>
-</tr>
-<!-- Cryptography: 0/10 = 0% -->
-<tr>
-<td align="left">Cryptography</td>
-<td align="left"><img src="assets/spacer.png" width="300" height="1" style="visibility:hidden;"></td>
-<td align="right">0/10</td>
-<td align="center"><a href="./crypto/">→</a></td>
-</tr>
-<!-- OSINT: 0/10 = 0% -->
-<tr>
-<td align="left">OSINT</td>
-<td align="left"><img src="assets/spacer.png" width="300" height="1" style="visibility:hidden;"></td>
-<td align="right">0/10</td>
-<td align="center"><a href="./osint/">→</a></td>
-</tr>
-<!-- Forensics: 9/10 = 90% -->
-<tr>
-<td align="left">Forensics</td>
-<td align="left"><img src="assets/bars/full.svg" width="270" height="14"><img src="assets/spacer.png" width="300" height="1" style="visibility:hidden;"></td>
-<td align="right">9/10</td>
-<td align="center"><a href="./forensics/">→</a></td>
-</tr>
-<!-- PWN: 0/10 = 0% -->
-<tr>
-<td align="left">PWN</td>
-<td align="left"><img src="assets/spacer.png" width="300" height="1" style="visibility:hidden;"></td>
-<td align="right">0/10</td>
-<td align="center"><a href="./pwn/">→</a></td>
-</tr>
-<!-- Hardware: 0/10 = 0% -->
-<tr>
-<td align="left">Hardware</td>
-<td align="left"><img src="assets/spacer.png" width="300" height="1" style="visibility:hidden;"></td>
-<td align="right">0/10</td>
-<td align="center"><a href="./hardware/">→</a></td>
-</tr>
-</tbody>
+  <thead>
+    <tr>
+      <th align="left">Категория</th>
+      <th align="right">Решено</th>
+      <th align="center">Открыть</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">Steganography</td>
+      <td align="right">3/10</td>
+      <td align="center"><a href="./stego/">Открыть →</a></td>
+    </tr>
+    <tr>
+      <td align="left">Web</td>
+      <td align="right">15/20</td>
+      <td align="center"><a href="./web/">Открыть →</a></td>
+    </tr>
+    <tr>
+      <td align="left">Reverse</td>
+      <td align="right">0/10</td>
+      <td align="center"><a href="./reverse/">Открыть →</a></td>
+    </tr>
+    <tr>
+      <td align="left">Misc</td>
+      <td align="right">6/10</td>
+      <td align="center"><a href="./misc/">Открыть →</a></td>
+    </tr>
+    <tr>
+      <td align="left">Cryptography</td>
+      <td align="right">0/10</td>
+      <td align="center"><a href="./crypto/">Открыть →</a></td>
+    </tr>
+    <tr>
+      <td align="left">OSINT</td>
+      <td align="right">0/10</td>
+      <td align="center"><a href="./osint/">Открыть →</a></td>
+    </tr>
+    <tr>
+      <td align="left">Forensics</td>
+      <td align="right">9/10</td>
+      <td align="center"><a href="./forensics/">Открыть →</a></td>
+    </tr>
+    <tr>
+      <td align="left">PWN</td>
+      <td align="right">0/10</td>
+      <td align="center"><a href="./pwn/">Открыть →</a></td>
+    </tr>
+    <tr>
+      <td align="left">Hardware</td>
+      <td align="right">0/10</td>
+      <td align="center"><a href="./hardware/">Открыть →</a></td>
+    </tr>
+  </tbody>
 </table>
+
 </div>
