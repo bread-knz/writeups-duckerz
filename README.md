@@ -21,23 +21,27 @@
     </tr>
   </thead>
   <tbody>
-    <!-- Steganography: 3/10 = 30% (3 full + 7 empty) -->
+    <!-- Steganography: 3/10 = 30% -->
     <tr>
       <td align="left">Steganography</td>
       <td align="left">
-        <img src="assets/bars/full.svg" width="90" height="14">
-        <img src="assets/bars/empty.svg" width="210" height="14">
+        <div style="display:flex; gap:0;">
+          <img src="assets/bars/full.svg" width="90" height="14">
+          <img src="assets/bars/empty.svg" width="210" height="14">
+        </div>
       </td>
       <td align="right">3/10</td>
       <td align="center"><a href="./stego/">→</a></td>
     </tr>
 
-    <!-- Web: 15/20 = 75% (15 full + 5 empty) -->
+    <!-- Web: 15/20 = 75% -->
     <tr>
       <td align="left">Web</td>
       <td align="left">
-        <img src="assets/bars/full.svg" width="225" height="14">
-        <img src="assets/bars/empty.svg" width="75" height="14">
+        <div style="display:flex; gap:0;">
+          <img src="assets/bars/full.svg" width="225" height="14">
+          <img src="assets/bars/empty.svg" width="75" height="14">
+        </div>
       </td>
       <td align="right">15/20</td>
       <td align="center"><a href="./web/">→</a></td>
@@ -47,18 +51,22 @@
     <tr>
       <td align="left">Reverse</td>
       <td align="left">
-        <img src="assets/bars/empty.svg" width="300" height="14">
+        <div style="display:flex; gap:0;">
+          <img src="assets/bars/empty.svg" width="300" height="14">
+        </div>
       </td>
       <td align="right">0/10</td>
       <td align="center"><a href="./reverse/">→</a></td>
     </tr>
 
-    <!-- Misc: 6/10 = 60% (6 full + 4 empty) -->
+    <!-- Misc: 6/10 = 60% -->
     <tr>
       <td align="left">Misc</td>
       <td align="left">
-        <img src="assets/bars/full.svg" width="180" height="14">
-        <img src="assets/bars/empty.svg" width="120" height="14">
+        <div style="display:flex; gap:0;">
+          <img src="assets/bars/full.svg" width="180" height="14">
+          <img src="assets/bars/empty.svg" width="120" height="14">
+        </div>
       </td>
       <td align="right">6/10</td>
       <td align="center"><a href="./misc/">→</a></td>
@@ -68,7 +76,9 @@
     <tr>
       <td align="left">Cryptography</td>
       <td align="left">
-        <img src="assets/bars/empty.svg" width="300" height="14">
+        <div style="display:flex; gap:0;">
+          <img src="assets/bars/empty.svg" width="300" height="14">
+        </div>
       </td>
       <td align="right">0/10</td>
       <td align="center"><a href="./crypto/">→</a></td>
@@ -78,18 +88,22 @@
     <tr>
       <td align="left">OSINT</td>
       <td align="left">
-        <img src="assets/bars/empty.svg" width="300" height="14">
+        <div style="display:flex; gap:0;">
+          <img src="assets/bars/empty.svg" width="300" height="14">
+        </div>
       </td>
       <td align="right">0/10</td>
       <td align="center"><a href="./osint/">→</a></td>
     </tr>
 
-    <!-- Forensics: 9/10 = 90% (9 full + 1 empty) -->
+    <!-- Forensics: 9/10 = 90% -->
     <tr>
       <td align="left">Forensics</td>
       <td align="left">
-        <img src="assets/bars/full.svg" width="270" height="14">
-        <img src="assets/bars/empty.svg" width="30" height="14">
+        <div style="display:flex; gap:0;">
+          <img src="assets/bars/full.svg" width="270" height="14">
+          <img src="assets/bars/empty.svg" width="30" height="14">
+        </div>
       </td>
       <td align="right">9/10</td>
       <td align="center"><a href="./forensics/">→</a></td>
@@ -99,7 +113,9 @@
     <tr>
       <td align="left">PWN</td>
       <td align="left">
-        <img src="assets/bars/empty.svg" width="300" height="14">
+        <div style="display:flex; gap:0;">
+          <img src="assets/bars/empty.svg" width="300" height="14">
+        </div>
       </td>
       <td align="right">0/10</td>
       <td align="center"><a href="./pwn/">→</a></td>
@@ -109,12 +125,17 @@
     <tr>
       <td align="left">Hardware</td>
       <td align="left">
-        <img src="assets/bars/empty.svg" width="300" height="14">
+        <div style="display:flex; gap:0;">
+          <img src="assets/bars/empty.svg" width="300" height="14">
+        </div>
       </td>
       <td align="right">0/10</td>
       <td align="center"><a href="./hardware/">→</a></td>
     </tr>
   </tbody>
+</table>
+
+</div>
 </table>
 
 </div>
