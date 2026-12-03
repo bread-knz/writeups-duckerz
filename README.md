@@ -1,8 +1,10 @@
 # writeups-duckerz
 
-<p align="center">
-  <h1 style="color: #FFD700; font-size: 52px; margin: 0;">DUCKERZ</h1>
-</p>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="80" viewBox="0 0 340 80">
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Arial Black, Arial, sans-serif" font-size="52"
+        font-weight="900" fill="#FFD700" letter-spacing="2">DUCKERZ</text>
+</svg>
 
 <p align="center" style="font-size: 20px;">
   <b>SOLVED: 30</b> &nbsp;&nbsp;&nbsp;&nbsp; <b>PROGRESS: 15%</b>
